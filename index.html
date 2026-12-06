@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小火箭官网：节点订阅</title>
+  <meta name="description" content="介绍 Shadowrocket（小火箭）的配置方法，推荐经过筛选的节点订阅套餐，覆盖 iOS、Android、Windows 与 macOS，导入订阅即可使用。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shadowrocket.host/">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <meta name="theme-color" content="#4F46E5">
+  <meta property="og:title" content="小火箭官网：节点订阅">
+  <meta property="og:description" content="介绍 Shadowrocket（小火箭）的配置方法，推荐稳定的节点订阅套餐，导入订阅即可使用。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shadowrocket.host/">
+  <meta property="og:image" content="https://shadowrocket.host/images/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "国区 App Store 为什么搜不到小火箭？",
+        "acceptedAnswer": { "@type": "Answer", "text": "Shadowrocket 仅在大陆以外的 App Store 上架，需要注册或切换到外区 Apple ID（如美区、港区）后再搜索安装。" }
+      },
+      {
+        "@type": "Question",
+        "name": "装好小火箭就能直接上网吗？",
+        "acceptedAnswer": { "@type": "Answer", "text": "不能。小火箭是空客户端，不含任何线路，需要导入订阅或手动添加节点后才能连接。" }
+      },
+      {
+        "@type": "Question",
+        "name": "订阅导入后提示更新失败怎么办？",
+        "acceptedAnswer": { "@type": "Answer", "text": "先检查链接是否完整、有无多余空格。部分订阅源需要先连上一条可用节点再点更新，通常即可拉取成功。" }
+      },
+      {
+        "@type": "Question",
+        "name": "支持哪些设备？",
+        "acceptedAnswer": { "@type": "Answer", "text": "iOS、Android、Windows 与 macOS 均可使用，订阅按设备数计费。" }
+      },
+      {
+        "@type": "Question",
+        "name": "哪个套餐适合大多数人？",
+        "acceptedAnswer": { "@type": "Answer", "text": "日常浏览、办公与影音，高级套餐在流量、速度和设备数之间较均衡，通常够用。" }
+      },
+      {
+        "@type": "Question",
+        "name": "开关打开但网页打不开？",
+        "acceptedAnswer": { "@type": "Answer", "text": "先换一个节点测速；若仍不行，临时把全局路由切到「代理」试试。全局正常则说明是规则分流的问题。" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><img class="brand-icon" src="images/icon.png" alt="小火箭 Logo"><span>小火箭加速官网</span></a>
+    <nav>
+      <a href="index.html">首页</a>
+      <a href="subscribe.html">订阅套餐</a>
+      <a href="#about">功能介绍</a>
+      <a href="#steps">使用教程</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div>
+      <a class="btn btn-sm" href="https://link.dagou.cloud" rel="nofollow noopener" target="_blank">立即订阅</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <img class="app-icon" src="images/icon.png" alt="小火箭 Shadowrocket">
+      <p class="kicker">iOS · Android · Windows · macOS 多端支持</p>
+      <h1>小火箭官网：节点订阅<br>Shadowrocket 使用与节点订阅指南</h1>
+      <p class="tag">小火箭是一款 iOS 上常用的规则代理工具，本身不含节点，需要配合一份订阅使用。这里整理了它的配置方法，并推荐一套经过筛选的节点套餐。</p>
+      <ul class="need">
+        <li>客户端：在 App Store 安装正版 Shadowrocket。</li>
+        <li>订阅：注册并购买节点套餐，复制订阅链接。</li>
+        <li>导入：把订阅链接导入小火箭，一键更新全部线路。</li>
+      </ul>
+      <div class="get-row">
+        <a class="btn" href="https://link.dagou.cloud" rel="nofollow noopener" target="_blank">立即订阅</a>
+        <a class="btn btn-line" href="subscribe.html">查看套餐</a>
+      </div>
+      <p class="get-note">三档月付方案 · 支持多设备 · <a href="#steps">查看使用教程 →</a></p>
+    </div>
+    <div class="stage">
+      <div class="phone-shot">
+        <img src="images/shot-1.png" alt="小火箭 Shadowrocket 运行主界面">
+      </div>
+      <p class="stage-note">Shadowrocket iOS 客户端运行界面</p>
+    </div>
+  </div>
+</section>
+
+<nav class="toc" aria-label="本页目录">
+  <div class="container toc-inner">
+    <a href="#about">关于小火箭</a>
+    <a href="#features">功能特性</a>
+    <a href="#concepts">核心概念</a>
+    <a href="#steps">使用教程</a>
+    <a href="#plans">套餐推荐</a>
+    <a href="#faq">常见问答</a>
+  </div>
+</nav>
+
+<section id="about">
+  <div class="container">
+    <h2>小火箭是什么</h2>
+    <p class="section-note">小火箭（Shadowrocket）是 iOS 平台的一款规则代理客户端，在 App Store 上架、一次买断。它只负责转发流量，不提供也不销售任何节点线路。装上之后需要自己准备一份订阅或节点，导入才能连接。</p>
+    <p class="section-note">理解这一点很重要：客户端和节点服务是两回事，小火箭决定「怎么连」，订阅决定「连到哪里」。下面的内容能帮你少走弯路。</p>
+  </div>
+</section>
+
+<section class="alt" id="features">
+  <div class="container">
+    <h2>它主要能做这些事</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>智能分流</h3>
+        <p>国内网站走直连，境外流量走代理，按规则自动切换，不影响国内应用的速度。</p>
+      </div>
+      <div class="card">
+        <h3>订阅管理</h3>
+        <p>订阅链接导入一次，之后点「更新」就能同步全部线路，不用一条条手填。</p>
+      </div>
+      <div class="card">
+        <h3>节点测速</h3>
+        <p>主界面一键测出各节点延迟，挑延迟低的连，省得来回试。</p>
+      </div>
+      <div class="card">
+        <h3>协议兼容</h3>
+        <p>支持 Shadowsocks、VMess、VLESS、Trojan 等常见协议。</p>
+      </div>
+      <div class="card">
+        <h3>规则可调</h3>
+        <p>可以按域名或 IP 自定义哪些直连、哪些代理、哪些屏蔽。</p>
+      </div>
+      <div class="card">
+        <h3>日志诊断</h3>
+        <p>连不上时能看日志，判断是 DNS、节点还是规则的问题。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="concepts">
+  <div class="container">
+    <h2>节点、订阅、规则，先分清这三样</h2>
+    <p class="section-note">很多人连不上、打不开，其实不是软件坏了，而是把这三样搞混了。</p>
+    <div class="concepts">
+      <div class="concept">
+        <strong>节点（Node）</strong>
+        <span>一条具体的线路，包含服务器地址、端口、协议和密钥，点一下就能切换。</span>
+      </div>
+      <div class="concept">
+        <strong>订阅（Subscription）</strong>
+        <span>一个指向节点列表的网址，导入后自动拉取并更新线路。别把它当成单条节点粘贴。</span>
+      </div>
+      <div class="concept">
+        <strong>规则（Rule）</strong>
+        <span>决定流量怎么走：直连、代理还是拦截，直接关系到速度和能否打开网站。</span>
+      </div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>名称</th>
+          <th>作用</th>
+          <th>从哪来</th>
+          <th>出错的常见表现</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>节点</td>
+          <td>决定流量走哪条线路</td>
+          <td>订阅拉取，或手动添加</td>
+          <td>超时、握手失败、连上没流量</td>
+        </tr>
+        <tr>
+          <td>订阅</td>
+          <td>自动管理节点列表</td>
+          <td>服务商提供</td>
+          <td>更新失败、列表空白、格式报错</td>
+        </tr>
+        <tr>
+          <td>规则</td>
+          <td>决定某网址直连还是代理</td>
+          <td>本地配置或远程规则集</td>
+          <td>国内网站变慢、国外打不开</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="alt" id="steps">
+  <div class="container">
+    <h2>四步开始使用</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <div>
+          <h3>注册并选择套餐</h3>
+          <p>点击「立即订阅」进入服务商页面，注册账号并按流量和设备数选择套餐。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div>
+          <h3>复制订阅链接</h3>
+          <p>购买后在用户中心找到订阅地址，复制完整链接，注意别漏字符。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div>
+          <h3>导入小火箭</h3>
+          <p>打开小火箭，点右上角「+」，类型选 Subscribe，粘贴链接保存，再点「更新」拉取线路。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div>
+          <h3>选节点并连接</h3>
+          <p>测速挑一条延迟低的节点，打开顶部开关，按提示授权 VPN 即可。</p>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:20px;">
+      <a class="btn" href="https://link.dagou.cloud" rel="nofollow noopener" target="_blank">立即订阅</a>
+    </p>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="container">
+    <h2>节点套餐推荐</h2>
+    <p class="section-note">三档月付方案，覆盖轻度浏览、日常主力与高流量需求，按需选择即可。</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>标准套餐</h3>
+        <div class="price">¥15<small> / 月</small></div>
+        <p class="desc">适合轻度浏览、学习与备用线路。</p>
+        <ul>
+          <li>100GB 月流量</li>
+          <li>最高 100Mbps</li>
+          <li>最多 1 台设备</li>
+          <li>支持常见客户端</li>
+        </ul>
+        <a class="btn" href="https://link.dagou.cloud" rel="nofollow noopener" target="_blank">立即订阅</a>
+      </div>
+      <div class="plan featured">
+        <span class="tag">均衡首选</span>
+        <h3>高级套餐</h3>
+        <div class="price">¥18<small> / 月</small></div>
+        <p class="desc">价格、流量与速度较均衡，日常主力推荐。</p>
+        <ul>
+          <li>200GB 月流量</li>
+          <li>最高 200Mbps</li>
+          <li>最多 3 台设备</li>
+          <li>支持常见客户端</li>
+        </ul>
+        <a class="btn" href="https://link.dagou.cloud" rel="nofollow noopener" target="_blank">立即订阅</a>
+      </div>
+      <div class="plan">
+        <h3>豪华套餐</h3>
+        <div class="price">¥36<small> / 月</small></div>
+        <p class="desc">适合高频、多设备与高流量需求。</p>
+        <ul>
+          <li>500GB 月流量</li>
+          <li>最高 500Mbps</li>
+          <li>最多 10 台设备</li>
+          <li>高峰期更稳定</li>
+        </ul>
+        <a class="btn" href="https://link.dagou.cloud" rel="nofollow noopener" target="_blank">立即订阅</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="container faq">
+    <h2>常见问题</h2>
+    <details>
+      <summary>国区 App Store 为什么搜不到小火箭？</summary>
+      <p>Shadowrocket 仅在大陆以外的 App Store 上架，需要注册或切换到外区 Apple ID（如美区、港区）后再搜索安装。</p>
+    </details>
+    <details>
+      <summary>装好小火箭就能直接上网吗？</summary>
+      <p>不能。小火箭是空客户端，不含任何线路，需要导入订阅或手动添加节点后才能连接。</p>
+    </details>
+    <details>
+      <summary>订阅导入后提示更新失败怎么办？</summary>
+      <p>先检查链接是否完整、有没有多余空格。部分订阅源需要先连上一条可用节点再点更新，通常即可拉取成功。</p>
+    </details>
+    <details>
+      <summary>支持哪些设备？</summary>
+      <p>iOS、Android、Windows 与 macOS 均可使用，订阅按设备数计费。</p>
+    </details>
+    <details>
+      <summary>哪个套餐适合大多数人？</summary>
+      <p>日常浏览、办公与影音，高级套餐在流量、速度和设备数之间较均衡，通常够用。</p>
+    </details>
+    <details>
+      <summary>开关打开但网页打不开？</summary>
+      <p>先换一个节点测速；若仍不行，临时把全局路由切到「代理」试试。全局正常则说明是规则分流的问题。</p>
+    </details>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>准备好一份稳定订阅了吗</h2>
+    <p>注册购买后，把订阅链接导入小火箭就能开始使用。</p>
+    <a class="btn" href="https://link.dagou.cloud" rel="nofollow noopener" target="_blank">立即订阅</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <h3>小火箭官网：节点订阅指南</h3>
+        <p>提供 Shadowrocket 使用教程与节点订阅套餐推荐</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">首页</a>
+        <a href="subscribe.html">订阅套餐</a>
+        <a href="robots.txt">robots.txt</a>
+        <a href="sitemap.xml">网站地图</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 小火箭官网 · shadowrocket.host · 仅供使用指南与套餐推荐</div>
+  </div>
+</footer>
+
+</body>
+</html>
